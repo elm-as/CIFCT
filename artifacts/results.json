@@ -1,0 +1,66 @@
+{
+  "dataset": {
+    "half_hours": 17568,
+    "test_half_hours": 4416,
+    "snapshot_refreshed_from_cigbr": true
+  },
+  "kpis": {
+    "official_mae": 9.7,
+    "longest_horizon_beating_official_h": 1.0,
+    "mae_Same time yesterday": 44.7,
+    "mae_LightGBM, level target": 46.2,
+    "mae_LightGBM, change target": 44.5,
+    "mae_Official forecast (horizon unknown)": 9.7,
+    "mae_LightGBM + same half-hour mix (leak)": 9.3
+  },
+  "scores_by_horizon": [
+    {
+      "horizon": 1,
+      "hours_ahead": 0.5,
+      "persistence": 4.91,
+      "same_time_yesterday": 44.7,
+      "lgbm_change": 3.46,
+      "official": 9.74
+    },
+    {
+      "horizon": 2,
+      "hours_ahead": 1.0,
+      "persistence": 8.94,
+      "same_time_yesterday": 44.7,
+      "lgbm_change": 6.01,
+      "official": 9.74
+    },
+    {
+      "horizon": 4,
+      "hours_ahead": 2.0,
+      "persistence": 16.36,
+      "same_time_yesterday": 44.7,
+      "lgbm_change": 10.98,
+      "official": 9.74
+    },
+    {
+      "horizon": 8,
+      "hours_ahead": 4.0,
+      "persistence": 28.64,
+      "same_time_yesterday": 44.7,
+      "lgbm_change": 19.7,
+      "official": 9.74
+    },
+    {
+      "horizon": 16,
+      "hours_ahead": 8.0,
+      "persistence": 41.52,
+      "same_time_yesterday": 44.7,
+      "lgbm_change": 30.34,
+      "official": 9.74
+    },
+    {
+      "horizon": 48,
+      "hours_ahead": 24.0,
+      "persistence": 44.7,
+      "same_time_yesterday": 44.7,
+      "lgbm_change": 44.46,
+      "official": 9.74
+    }
+  ]
+}
